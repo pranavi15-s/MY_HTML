@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<style>
+        body {
+            background-color: lightyellow;
+        }
+    </style>
+<body>
+    <h1 style="background-color: yellow; text-align: center;"><u>Register Form</u></h1>
+    <form>
+        <fieldset>
+            <legend style = "background-color:beige; text-align:center;">Register Form</legend>
+            <label>Enter the firstname:</label>
+            <input type="text" name="firstname" placeholder="Enter the firstname" required><br><br>
+            <label>Enter the lastname:</label>
+            <input type="text" name="lastname" placeholder="Enter the lastname" required><br><br>
+            <label>Enter the Date of birth:</label>
+            <input type="date" name="dob" placeholder="Enter the date of birth" required><br><br>
+            <label>Enter the emailaddress:</label>
+            <input type="emailaddress" name="emailaddress" placeholder="Enter the emailaddress" required><br><br>
+            <label>Enter the phonenumber:</label>
+             <input type="phonenumber" name="phonenumber" placeholder="Enter the phonenumber" required><br><br> 
+             <label>Enter Gender:</label>
+             <input type="radio" name="gender" value="male" required>Male
+             <input type="radio" name="gender" value="female" required>Female<br><br>
+            <label>Enter the password:</label>
+            <input type="password" name="password" placeholder="Enter the password" required><br><br>
+            <label>Confirm the password:</label>
+            <input type="password" name="confirm_password" placeholder="Confirm the password" required><br><br>
+            <select name="country" required>
+                <option value="">Select your country</option>
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="uk">UK</option>
+            </select>
+            <button>Register</button>
+        </fieldset>
+    </form>
+    <br><br>
+    <a href="flexwithnavbar.html" style="background-color: blueviolet; text-align: left;">back to navbar page</a>
+    
+</body>
+</html>
