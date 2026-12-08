@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array of Objects</h1>
+    <script>
+    let students = [
+        { name: "pranavi", age: 18, grade: "A",city:"Hyderabad" },
+        { name: "lalu", age: 20, grade: "A",city:"Bangalore" },
+        { name: "hemanth", age: 100, grade: "A",city:"mentalhospital" },
+        { name: "nikki", age: 18, grade: "A",city:"Mumbai" }
+    ];
+    document.write("<h2>Student Details</h2>");
+
+        students.forEach(student => {
+            document.write("Name: " + student.name + "<br>");
+            document.write("Age: " + student.age + "<br>");
+            document.write("Grade: " + student.grade + "<br>");
+            document.write("City: " + student.city + "<br>");
+        
+        });
+
+    </script>
+    
+</body>
+</html>
