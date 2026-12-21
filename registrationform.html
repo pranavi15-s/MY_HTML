@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form id="registerform">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" id="confirm" name="confirm">
+        <br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile">
+        <br><br>
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <script>
+
+        document.getElementById("registerform").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let username = document.getElementById("username").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+            let confirm = document.getElementById("confirm").value;
+            let mobile = document.getElementById("mobile").value;
+            let gender = document.getElementById("gender").value;
+
+            if (username === "") {
+                alert("Please enter Username");
+            }
+            else if (email === "") {
+                alert("Please enter Email");
+            }
+            else if (password === "") {
+                alert("Please enter Password");
+            }
+            else if (confirm === "") {
+                alert("Please enter Confirm Password");
+            }
+            else if (mobile === "") {
+                alert("Please enter Mobile Number");
+            }
+            else if (gender === "") {
+                alert("Please select Gender");
+            }
+            else if (password !== confirm) {
+                alert("Passwords do not match!");
+            }
+            else if (!/^\d{10}$/.test(mobile)) {
+                alert("Enter a valid 10-digit mobile number.");
+            }
+            else {
+                alert("Registration successful!\nWelcome " + username);
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for DOM Handling Function</h1>
+    <table border ="1" cellpadding="10" cellspacing="0">
+        <tr>
+
+        
+        <td id="c1">cell 1</td>
+        <td id="c2">cell 2</td>
+        <td id="c3">cell 3</td>
+        </tr>
+        <tr>
+            <td id="c4">cell 4</td>
+            <td id="c5">cell 5</td>
+            <td id="c6">cell 6</td>
+        </tr>
+        <tr>
+            <td id="c7">cell 7</td>
+            <td id="c8">cell 8</td>
+            <td id="c9">spclcell 9</td>
+        </tr>
+    </table>
+    <script>
+        document.getElementById("c2").addEventListener("click", function() {
+            this.style.backgroundColor = "pink";
+        });
+        document.getElementById("c3").addEventListener("click", function() {
+            this.style.backgroundColor = "pink";
+        });
+        document.getElementById("c1").addEventListener("click", function() {
+            let x=document.querySelectorAll("tr:nth-child(1) td");
+            x.forEach(cell=>{if(!cell.style.backgroundColor){
+                cell.style.backgroundColor="green";}
+            });
+        });
+        document.getElementById("c5").addEventListener("click", function() {
+            this.style.backgroundColor = "purple";
+        });
+        document.getElementById("c6").addEventListener("click", function() {
+            this.style.backgroundColor = "purple";
+        });
+        document.getElementById("c4").addEventListener("click", function() {
+            let x=document.querySelectorAll("tr:nth-child(2) td");
+            x.forEach(cell=>{if(!cell.style.backgroundColor){
+                cell.style.backgroundColor="yellow";}
+            });
+        });
+        document.getElementById("c9").addEventListener("click", function() {
+            let x=document.querySelectorAll( "td");
+            x.forEach(cell=>{if(!cell.style.backgroundColor){
+                cell.style.backgroundColor="pink";}
+            });
+        });
+    </script>
+    
+</body>
+</html>
